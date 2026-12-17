@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<keymap>
+  <FullscreenLiveTV>
+    <keyboard>
+      <up>ChannelUp</up>
+      <down>ChannelDown</down>
+      <return>ActivateWindow(PVROSDChannels)</return>
+      <enter>ActivateWindow(PVROSDChannels)</enter>
+      <backspace>ActivateWindow(TVGuide)</backspace>
+      <browser_back>ActivateWindow(TVGuide)</browser_back>
+      <escape>ActivateWindow(TVGuide)</escape>
+      <key id="65446">ActivateWindow(TVGuide)</key>
+      <menu>ActivateWindow(TVGuide)</menu>
+    </keyboard>
+    <remote>
+      <up>ChannelUp</up>
+      <down>ChannelDown</down>
+      <select>ActivateWindow(PVROSDChannels)</select>
+      <back>ActivateWindow(TVGuide)</back>
+      <menu>ActivateWindow(TVGuide)</menu>
+    </remote>
+  </FullscreenLiveTV>
+</keymap>

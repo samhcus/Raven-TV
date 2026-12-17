@@ -1,0 +1,292 @@
+[
+  {
+    "id": "ESPN.us@HD",
+    "name": "ESPN",
+    "group": "Sports",
+    "epg": "465198"
+  },
+  {
+    "id": "ESPN2.us@HD",
+    "name": "ESPN2",
+    "group": "Sports",
+    "epg": "465373"
+  },
+  {
+    "id": "ESPNU.us@HD",
+    "name": "ESPNU",
+    "group": "Sports",
+    "epg": "465108"
+  },
+  {
+    "id": "FoxSports1.us@HD",
+    "name": "FS1",
+    "group": "Sports",
+    "epg": "465291"
+  },
+  {
+    "id": "NBATV.us@SD",
+    "name": "NBA TV",
+    "group": "Sports",
+    "epg": "464912"
+  },
+  {
+    "id": "NHLNetwork.us@SD",
+    "name": "NHL Network",
+    "group": "Sports",
+    "epg": "465348"
+  },
+  {
+    "id": "CartoonNetwork.us@HDEast",
+    "name": "Cartoon Network",
+    "group": "Entertainment",
+    "epg": "465267"
+  },
+  {
+    "id": "Boomerang.us@SD",
+    "name": "Boomerang",
+    "group": "Entertainment",
+    "epg": "464755"
+  },
+  {
+    "id": "TBS.us@East",
+    "name": "TBS",
+    "group": "Entertainment",
+    "epg": "465285"
+  },
+  {
+    "id": "TNT.us@East",
+    "name": "TNT",
+    "group": "Entertainment",
+    "epg": "465114"
+  },
+  {
+    "id": "ComedyCentral.us@East",
+    "name": "Comedy Central",
+    "group": "Entertainment",
+    "epg": "464922"
+  },
+  {
+    "id": "Bravo.us@East",
+    "name": "Bravo",
+    "group": "Entertainment",
+    "epg": "464753"
+  },
+  {
+    "id": "ParamountNetwork.us@East",
+    "name": "Paramount Network",
+    "group": "Entertainment",
+    "epg": "464882"
+  },
+  {
+    "id": "SYFY.us@East",
+    "name": "SYFY",
+    "group": "Entertainment",
+    "epg": "465053"
+  },
+  {
+    "id": "DiscoveryChannel.us@East",
+    "name": "Discovery",
+    "group": "Documentary",
+    "epg": "465364"
+  },
+  {
+    "id": "InvestigationDiscovery.us@East",
+    "name": "Investigation Discovery",
+    "group": "Documentary",
+    "epg": "465294"
+  },
+  {
+    "id": "History.us@East",
+    "name": "History",
+    "group": "Documentary",
+    "epg": "465176"
+  },
+  {
+    "id": "NationalGeographic.us@East",
+    "name": "National Geographic",
+    "group": "Documentary",
+    "epg": "465089"
+  },
+  {
+    "id": "FoodNetwork.us@East",
+    "name": "Food Network",
+    "group": "Lifestyle",
+    "epg": "464984"
+  },
+  {
+    "id": "MTV.us@East",
+    "name": "MTV",
+    "group": "Entertainment",
+    "epg": "465080"
+  },
+  {
+    "id": "VH1.us@East",
+    "name": "VH1",
+    "group": "Entertainment",
+    "epg": "465206"
+  },
+  {
+    "id": "CNN.us@HD",
+    "name": "CNN",
+    "group": "News",
+    "epg": "464857"
+  },
+  {
+    "id": "TheWeatherChannel.us@SD",
+    "name": "The Weather Channel",
+    "group": "News",
+    "epg": "465272"
+  },
+  {
+    "id": "AnimalPlanet.us@East",
+    "name": "Animal Planet",
+    "group": "Documentary",
+    "epg": "465310"
+  },
+  {
+    "id": "BigTenNetwork.us@SD",
+    "name": "Big Ten Network",
+    "group": "Sports",
+    "epg": "465073"
+  },
+  {
+    "id": "Cinemax.us@West",
+    "name": "Cinemax West",
+    "group": "Movies",
+    "epg": "465191"
+  },
+  {
+    "id": "E.us@East",
+    "name": "E Entertainment",
+    "group": "Entertainment",
+    "epg": "464832"
+  },
+  {
+    "id": "HallmarkMystery.us@East",
+    "name": "Hallmark Mystery",
+    "group": "Entertainment",
+    "epg": "465167"
+  },
+  {
+    "id": "IFC.us@East",
+    "name": "IFC",
+    "group": "Movies",
+    "epg": "465081"
+  },
+  {
+    "id": "NickJr.us@East",
+    "name": "Nick Jr",
+    "group": "Entertainment",
+    "epg": "464911"
+  },
+  {
+    "id": "Nicktoons.us@East",
+    "name": "Nicktoons",
+    "group": "Entertainment",
+    "epg": "465038"
+  },
+  {
+    "id": "Starz.us@West",
+    "name": "Starz West",
+    "group": "Movies",
+    "epg": "465370"
+  },
+  {
+    "id": "B4UMovies.in@India",
+    "name": "B4U Movies",
+    "group": "Bollywood",
+    "epg": "577237",
+    "country": "in"
+  },
+  {
+    "id": "B4UKadak.in@SD",
+    "name": "B4U Kadak",
+    "group": "Bollywood",
+    "epg": "577156",
+    "country": "in"
+  },
+  {
+    "id": "B4UMusic.in@India",
+    "name": "B4U Music",
+    "group": "India",
+    "epg": "576967",
+    "country": "in"
+  },
+  {
+    "id": "SonyEntertainmentTelevision.in@HD",
+    "name": "Sony Entertainment",
+    "group": "India",
+    "epg": "577234",
+    "country": "in"
+  },
+  {
+    "id": "SonyMax.in@SD",
+    "name": "Sony Max",
+    "group": "Bollywood",
+    "epg": "577197",
+    "country": "in"
+  },
+  {
+    "id": "ZeeCinema.in@HD",
+    "name": "Zee Cinema",
+    "group": "Bollywood",
+    "epg": "577011",
+    "country": "in"
+  },
+  {
+    "id": "ZeeAction.in@SD",
+    "name": "Zee Action",
+    "group": "Bollywood",
+    "epg": "577172",
+    "country": "in"
+  },
+  {
+    "id": "ZeeNews.in@SD",
+    "name": "Zee News",
+    "group": "India",
+    "epg": "432793",
+    "country": "in"
+  },
+  {
+    "id": "StarSportsKhel.in@SD",
+    "name": "Star Sports Khel",
+    "group": "India",
+    "epg": "576956",
+    "country": "in"
+  },
+  {
+    "id": "TV1.my@SD",
+    "name": "TV1 Malaysia",
+    "group": "Malaysia",
+    "epg": "370136",
+    "country": "my"
+  },
+  {
+    "id": "TV2.my@SD",
+    "name": "TV2 Malaysia",
+    "group": "Malaysia",
+    "epg": "370135",
+    "country": "my"
+  },
+  {
+    "id": "Okey.my@SD",
+    "name": "Okey",
+    "group": "Malaysia",
+    "epg": "370134",
+    "country": "my"
+  },
+  {
+    "id": "BeritaRTM.my@SD",
+    "name": "Berita RTM",
+    "group": "Malaysia",
+    "epg": "370132",
+    "country": "my"
+  },
+  {
+    "id": "CNA.sg@SD",
+    "name": "CNA",
+    "group": "Singapore",
+    "epg": "492874",
+    "country": "sg"
+  }
+]

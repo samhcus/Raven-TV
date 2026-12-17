@@ -1,0 +1,8 @@
+.private/
+.raven-tv/
+__pycache__/
+*.pyc
+*.apk
+*.key
+*.p12
+*.keystore

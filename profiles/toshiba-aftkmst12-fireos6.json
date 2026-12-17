@@ -1,0 +1,38 @@
+{
+  "id": "toshiba-aftkmst12-fireos6",
+  "model": "AFTKMST12",
+  "sdk": 25,
+  "description": "Tested Toshiba Fire OS 6 model only. Disable packages reversibly. Keep Alexa extras unless explicitly selected.",
+  "packages": [
+    "com.amazon.avod",
+    "com.amazon.bueller.music",
+    "com.amazon.bueller.photos",
+    "com.amazon.cloud9",
+    "com.amazon.dp.logger",
+    "com.amazon.firebat",
+    "com.amazon.gamehub",
+    "com.amazon.imdb.tv.android.app",
+    "com.amazon.kso.blackbird",
+    "com.amazon.minitv.android.app",
+    "com.amazon.naatyam",
+    "com.amazon.perfcollection",
+    "com.amazon.recess",
+    "com.amazon.shoptv.client",
+    "com.amazon.shoptv.firetv.client",
+    "com.amazon.tahoe",
+    "com.amazon.tmm.tutorial",
+    "com.amazon.tv.developer.dataservice",
+    "com.amazon.tv.fw.metrics",
+    "com.amazon.wirelessmetrics.service",
+    "com.android.printspooler",
+    "com.imdb.livingroom.firetv"
+  ],
+  "optional": {
+    "alexa": [
+      "com.amazon.alexa.externalmediaplayer.fireos",
+      "com.amazon.alexamediaplayer.runtime.ftv",
+      "com.amazon.tv.alexaalerts",
+      "com.amazon.tv.alexanotifications"
+    ]
+  }
+}

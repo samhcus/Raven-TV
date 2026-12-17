@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="service.raven.channels" name="Live TV guide refresh" version="0.1.0" provider-name="Raven Remote">
+  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Refresh a focused live TV playlist and programme guide.</summary>
+    <description lang="en_GB">Runs only inside Kodi. No server, account, tracking, or stream proxy. Public sources can change or be unavailable.</description>
+    <platform>all</platform><license>MIT</license>
+  </extension>
+</addon>
