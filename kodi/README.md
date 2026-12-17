@@ -10,8 +10,9 @@ stream URLs. Generated files belong only in Kodi's addon data directory.
 The default profile curates 46 channels across the US, India/Bollywood,
 Malaysia and Singapore. This is a focused selection, not a full-country dump.
 The earlier 41-channel TV setup passed a restart check; the owner confirmed
-picture/audio through Kodi. The international revision needs a fresh device
-acceptance check before being described as installed.
+picture/audio through Kodi. The international profile is now installed on that
+TV with all 46 current programme rows and an automatic on-TV refresh. Its final
+post-update restart check remains pending while the TV is offline.
 
 Channel 5 Singapore is not enabled: the public source tested returned a fixed
 48-second playlist, and the alternative license-based source rejected playback.

@@ -68,6 +68,8 @@ reset accounts or overwrite backgrounds.
    Home Options and preserve existing background settings.
 2. Install and pair [Raven Remote](https://github.com/samhcus/vikings-remote).
    Add its local address to your iPhone Home Screen from Safari's Share menu.
+   The [compact 0.4 preview](https://github.com/samhcus/vikings-remote/releases/tag/v0.4.0-rc.1)
+   adds Settings and editable control groups.
    For gallery backgrounds, enable **Allow photo backgrounds** in the companion's
    TV settings, then use **More → Background** on the phone.
 3. Install [Kodi](https://kodi.tv/download/android/) and its official IPTV
