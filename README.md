@@ -63,9 +63,15 @@ reset accounts or overwrite backgrounds.
 
 1. Install [dumbtv home](https://github.com/humblemuzzu/dumbtv/tree/main/launcher)
    and follow its Fire OS Keeper/usage-access instructions. Verify the physical
-   Home button after reboot. Pick your own background.
+   Home button after reboot. The [reference layout](config/home.example.conf)
+   lists the matching visual choices and app names. Apply those choices through
+   Home Options and preserve existing background settings.
 2. Install and pair [Raven Remote](https://github.com/samhcus/vikings-remote).
    Add its local address to your iPhone Home Screen from Safari's Share menu.
+   The [compact 0.4 preview](https://github.com/samhcus/vikings-remote/releases/tag/v0.4.0-rc.1)
+   adds Settings and editable control groups.
+   For gallery backgrounds, enable **Allow photo backgrounds** in the companion's
+   TV settings, then use **More → Background** on the phone.
 3. Install [Kodi](https://kodi.tv/download/android/) and its official IPTV
    Simple client. Follow the [guide setup](kodi/README.md), and call its Home
    tile **Kodi**.
@@ -85,8 +91,9 @@ or personal VPS configuration is bundled.
 ## Verification and boundaries
 
 The original Toshiba setup has owner-confirmed AirPlay, photo backgrounds and
-Kodi picture/audio, plus a bounded restart test. The new public CLI has unit
-tests; it has not been used as a fresh end-to-end installer on another TV.
+Kodi picture/audio, plus a bounded restart test. The public CLI has unit tests
+and passed read-only inspect/preview on the original Toshiba. It has not been
+used as a fresh end-to-end installer on another TV.
 The currently published remote release and its verification record remain in
 the controller repository. Public streams can change, stop or be restricted.
 This toolkit is not a cable subscription or a license to every title.
